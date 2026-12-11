@@ -485,7 +485,7 @@ The variable names have been shortened, but the numbers come out the same.
 
 ### Example 3: collider bias
 
-- Dataset: [`learning3.csv`](./learning3.csv)
+- Dataset: [`promotions.csv`](./promotions.csv)
 - Description: Data from a scenario in which networking ability and competence
   are not causally related, but both lead to promotions.
 - Format: CSV file that contain 1000 observations and 3 variables:
