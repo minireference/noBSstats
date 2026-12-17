@@ -76,22 +76,23 @@ These are the datasets used in examples and explanations throughout the book.
  - `kombuchapop.csv`
 
 
+
 ### Dataset 5: Doctors sleep study
 - Dataset: [``doctors.csv`](./`doctors.csv)
 - Description: 
-- Format: CSV file that contain n observations and k variables:
-  - `id`
+- Format: CSV file that contain 156 and 9 variables:
+  - `permit`: a unique identifier for each doctor
+  - `loc`: location where the doctor lives (`rur` = rural or `urb` = urban)
+  - `work`: workplace type (`hos`pital, `cli`nic, or `eld`erly home)
+  - `hours`: number of work hours per week
+  - `caf`: caffeine consumption (cups per week)
+  - `alc`: alcohol consumption (standard drinks per week)
+  - `weed`: marijuana consumption (grams per week)
+  - `exrc`: exercise (hours per week)
+  - `score`: the sleep score (out of 100)
 - Source:
   - Synthetic data
 
-
-
-### IQ score comparison
-- Dataset: [`iqs2.csv`](./iqs2.csv)
-- Description: 
-- Format: CSV file that contain n observations and k variables:
-  - `id`
-- Source:
 
 
 ### IQ scores
@@ -101,6 +102,14 @@ These are the datasets used in examples and explanations throughout the book.
   - `id`
 - Source:
 
+
+
+### IQ score comparison
+- Dataset: [`iqs2.csv`](./iqs2.csv)
+- Description: 
+- Format: CSV file that contain n observations and k variables:
+  - `id`
+- Source:
 
 
 
@@ -168,7 +177,7 @@ An experiment whether training increases income.
 - Datasets: [`howell30.csv`](./howell30.csv)
 - Description: Demographic data from Kalahari !Kung San people of Botswana collected by Nancy Howell.
   The dataset `howell30.csv` is a subset of the data that selects individuals under the age of 30.
-- Format: CSV file that contain n observations and k variables:
+- Format: CSV file that contain 298 observations and 5 variables:
   - `caseid`: unique identifier 
   - `sex`: sex `M` or `F`
   - `age`: age in years
@@ -357,7 +366,9 @@ This dataset records duration of the eruption and the waiting time between erupt
 - Description: 
 - Format: CSV file that contain n observations and k variables:
   - `id`
-- Source:
+- Source: https://github.com/drkamarul/multivar_data_analysis/blob/main/data/asthma.csv
+- Use cases:
+  - Exercise in Section 4.6
 
 
 ### Admissions (binary decision)
