@@ -363,10 +363,15 @@ This dataset records duration of the eruption and the waiting time between erupt
 
 ### Asthma
 - Dataset: [`asthma.csv`](./asthma.csv)
-- Description: 
-- Format: CSV file that contain n observations and k variables:
-  - `id`
-- Source: https://github.com/drkamarul/multivar_data_analysis/blob/main/data/asthma.csv
+- Description: count of asthma attacks that a group of patients
+- Format: CSV file that contain 120 observations and 4 variables:
+  - `gender`: gender of the patient (`male` or `female`)
+  - `res_inf`: does the patient experience recurrent respiratory infections (`yes` or `no`)
+  - `ghq12`: General Health Questionnaire 12 (GHQ-12) score of psychological well being (ranges from 0 to 36)
+  - `attack`: number of asthma attacks per year (count)
+- Source:
+  - https://github.com/drkamarul/multivar_data_analysis/blob/main/data/asthma.csv
+  - See also https://bookdown.org/drki_musa/dataanalysis/poisson-regression.html 
 - Use cases:
   - Exercise in Section 4.6
 
